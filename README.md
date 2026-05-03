@@ -1,4 +1,4 @@
-# IsingForge
+# IsingForge Engine
 
 ![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)
 ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=flat&logo=rust&logoColor=white)
@@ -6,7 +6,7 @@
 
 ![Isingforge Interface](assets/screenshot.png)
 
-IsingForge is a GPU-accelerated, continuous-time heuristic solver for combinatorial optimization problems, specifically targeting Max-Cut and Quadratic Unconstrained Binary Optimization (QUBO) formulations. 
+**IsingForge Engine** is a GPU-accelerated, continuous-time heuristic solver for combinatorial optimization problems, specifically targeting Max-Cut and Quadratic Unconstrained Binary Optimization (QUBO) formulations. 
 
 Built with Rust, wgpu, and egui, the engine executes massively parallel phase-relaxation dynamics directly on the GPU via Compute Shaders (WGSL), offering real-time visualization and high-throughput computation directly in the browser or natively.
 
